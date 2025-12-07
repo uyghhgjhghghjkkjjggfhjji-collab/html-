@@ -1,0 +1,29 @@
+
+<html>
+<head>
+    <title>تقرير عن ميسي</title>
+</head>
+<body style="font-family:Arial; background:#f0f8ff; padding:20px; text-align:right;">
+
+    <div style="background:white; padding:20px; border-radius:8px; margin:10px 0;">
+        <p><strong>الاسم:</strong> ليونيل ميسي</p>
+        <p><strong>الجنسية:</strong> أرجنتيني</p>
+        <p><strong>الميلاد:</strong> 24 يونيو 1987</p>
+    </div>
+
+    <div style="background:white; padding:20px; border-radius:8px; margin:10px 0;">
+        <p><strong>المركز:</strong> مهاجم</p>
+        <p><strong>الفريق الحالي:</strong> إنتر ميامي</p>
+        <p><strong>الفراق السابقة:</strong> برشلونة - باريس سان جيرمان</p>
+    </div>
+
+    <div style="background:white; padding:20px; border-radius:8px; margin:10px 0;">
+        <p><strong>أبرز الإنجازات:</strong></p>
+        <p> كأس العالم 2022</p>
+        <p> 8 كرات ذهبية</p>
+        <p> 4 دوري أبطال أوروبا</p>
+        <p> الكأس الذهبية 2022</p>
+    </div>
+
+</body>
+</html>
